@@ -9,9 +9,9 @@ public class OOPSBannerApp{
 		 lines[5]= String.join(" "," **    ** " , " **    ** " , "*     " , " **  ** ");
 		 lines[6]= String.join(" ","   ***    " , "   ***    " , "*     " , "  ***** ");
 		 
-		for(int i=0;i<7;i++){
-			System.out.println(lines[i]);
-		}
+		for (String line : lines) {
+            System.out.println(line);
+        }
 	
 		}
 	
